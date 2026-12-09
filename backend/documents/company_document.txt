@@ -1,0 +1,10 @@
+Our application uses React for the frontend
+and FastAPI for the backend.
+
+Authentication is implemented using JWT.
+
+Access tokens expire after 15 minutes.
+
+Refresh tokens are valid for 7 days.
+
+PostgreSQL is used as the primary database.
